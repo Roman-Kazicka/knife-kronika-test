@@ -1,0 +1,18 @@
+- skupina: "Start here"
+  polozky:
+    - { url: "/en/", nazov: "Home" }
+    - { url: "/en/mentor/", nazov: "Mentor: let it guide you" }
+- skupina: "Course, step by step"
+  polozky:
+    - { url: "/en/knifes/K000001-getting-started-with-knife/", nazov: "1 · Getting started with KNIFE" }
+    - { url: "/en/knifes/K000002-github-account-and-template-copy/", nazov: "2 · GitHub account and your copy" }
+    - { url: "/en/knifes/K000003-edit-a-note-in-the-browser/", nazov: "3 · Your first note, in the browser" }
+    - { url: "/en/knifes/K000004-your-own-page-with-github-pages/", nazov: "4 · Your own page" }
+- skupina: "More lessons (Slovak for now)"
+  polozky:
+    - { url: "/knifes/K000005-sukromne-alebo-verejne/", nazov: "Private or public" }
+    - { url: "/knifes/K000006-vscode-a-claude-code/", nazov: "VS Code and Claude Code" }
+    - { url: "/knifes/K000007-vlastna-domena-ako-subdomena/", nazov: "Your own domain" }
+- skupina: "Language"
+  polozky:
+    - { url: "/", nazov: "Slovenčina" }

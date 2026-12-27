@@ -1,0 +1,9 @@
+.DS_Store
+.env
+*.key
+node_modules/
+_site/
+vendor/
+.bundle/
+.jekyll-cache/
+Gemfile.lock

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'sk' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <style>
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;color:#222;margin:0}
+    .wrap{display:grid;grid-template-columns:16rem minmax(0,1fr);min-height:100vh}
+    nav.side{background:#f6f7f9;border-right:1px solid #e3e5e8;padding:1rem}
+    nav.side .brand{display:block;font-weight:700;color:#222;text-decoration:none;margin-bottom:1rem}
+    .lang{font-size:.85rem;margin:-.5rem 0 .5rem;color:#6b7280}
+    nav.side h4{margin:1rem 0 .3rem;font-size:.75rem;letter-spacing:.05em;text-transform:uppercase;color:#6b7280}
+    nav.side ul{list-style:none;margin:0;padding:0}
+    nav.side a{display:block;padding:.25rem .5rem;border-radius:4px;color:#333;text-decoration:none;font-size:.92rem}
+    nav.side a:hover{background:#e8ebf0}
+    nav.side a.on{background:#0b5fff;color:#fff}
+    main{padding:1.5rem 2rem 4rem;max-width:50rem}
+    a{color:#0b5fff}
+    table{border-collapse:collapse;display:block;overflow-x:auto}
+    th,td{border:1px solid #ccc;padding:.35rem .6rem;text-align:left}
+    pre,code{background:#f4f4f4;border-radius:4px}
+    pre{padding:.8rem;overflow-x:auto}
+    code{padding:.1rem .3rem}
+    pre code{padding:0}
+    blockquote{margin-left:0;padding-left:1rem;border-left:4px solid #ddd;color:#555}
+    img{max-width:100%}
+    .pager{display:flex;justify-content:space-between;gap:1rem;margin-top:3rem;padding-top:1rem;border-top:1px solid #ddd}
+    @media (max-width:820px){
+      .wrap{display:block}
+      nav.side{border-right:0;border-bottom:1px solid #e3e5e8}
+      main{padding:1rem}
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="side" aria-label="Navigácia kurzu">
+    <a class="brand" href="{{ site.baseurl }}/">🔪 {{ site.title }}</a>
+    {% assign nav = site.data.kapitoly %}{% if page.lang == "en" %}{% assign nav = site.data.kapitoly_en %}{% endif %}
+    <div class="lang"><a href="{{ '/' | relative_url }}">SK</a> · <a href="{{ '/en/' | relative_url }}">EN</a>{% if page.alt %} · <a href="{{ page.alt | relative_url }}">{% if page.lang == "en" %}Slovenská verzia{% else %}English version{% endif %}</a>{% endif %}</div>
+    {% for g in nav %}
+      <h4>{{ g.skupina }}</h4>
+      <ul>
+      {% for p in g.polozky %}
+        <li><a href="{{ p.url | relative_url }}" class="{% if page.url == p.url %}on{% endif %}">{{ p.nazov }}</a></li>
+      {% endfor %}
+      </ul>
+    {% endfor %}
+  </nav>
+  <main>
+    {{ content }}
+    {% assign kurz = nav[1].polozky %}
+    {% assign idx = -1 %}
+    {% for p in kurz %}{% if p.url == page.url %}{% assign idx = forloop.index0 %}{% endif %}{% endfor %}
+    {% if idx >= 0 %}
+      {% assign prev = idx | minus: 1 %}
+      {% assign next = idx | plus: 1 %}
+      <div class="pager">
+        <span>{% if prev >= 0 %}<a href="{{ kurz[prev].url | relative_url }}">← {{ kurz[prev].nazov }}</a>{% endif %}</span>
+        <span>{% if next < kurz.size %}<a href="{{ kurz[next].url | relative_url }}">{{ kurz[next].nazov }} →</a>{% endif %}</span>
+      </div>
+    {% endif %}
+  </main>
+</div>
+</body>
+</html>

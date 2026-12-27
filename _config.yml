@@ -1,0 +1,30 @@
+# Minimálny web pre GitHub Pages (vstavaný Jekyll, bez inštalácie).
+title: "Moje KNIFE"
+description: "Zbierka toho, čo som sa naučil."
+lang: sk
+
+# Adresu (url, baseurl) nastaví GitHub Pages sám, nič tu dopĺňať netreba.
+
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
+  - jekyll-readme-index
+  - jekyll-default-layout
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+# Tieto súbory sa na web nedostanú.
+exclude:
+  - CLAUDE.md
+  - .claude
+  - Gemfile
+  - postup.md
+  - tools
+  - Gemfile.lock
+  - vendor
+  - node_modules

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" font-family="system-ui,Segoe UI,sans-serif" font-size="14">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker>
+  </defs>
+  <rect width="920" height="470" fill="#ffffff"/>
+  <text x="460" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">Ako to celé funguje</text>
+
+  <rect x="20" y="70" width="170" height="110" rx="12" fill="#eef2ff" stroke="#4f46e5"/>
+  <text x="105" y="100" text-anchor="middle" font-weight="700" fill="#312e81">TY</text>
+  <text x="105" y="124" text-anchor="middle" fill="#312e81">povieš, čo vieš</text>
+  <text x="105" y="143" text-anchor="middle" fill="#312e81">a čo chceš dosiahnuť</text>
+
+  <rect x="250" y="55" width="200" height="140" rx="12" fill="#fff7ed" stroke="#ea580c"/>
+  <text x="350" y="85" text-anchor="middle" font-weight="700" fill="#7c2d12">MENTOR (Claude)</text>
+  <text x="350" y="110" text-anchor="middle" fill="#7c2d12">vedie krok za krokom,</text>
+  <text x="350" y="129" text-anchor="middle" fill="#7c2d12">kontroluje, zapisuje</text>
+  <text x="350" y="148" text-anchor="middle" fill="#7c2d12">postup, pomáha</text>
+  <text x="350" y="175" text-anchor="middle" font-size="12" fill="#9a3412">príkaz /kurz</text>
+
+  <rect x="250" y="250" width="200" height="110" rx="12" fill="#ecfdf5" stroke="#059669"/>
+  <text x="350" y="280" text-anchor="middle" font-weight="700" fill="#064e3b">TVOJ REPOZITÁR</text>
+  <text x="350" y="304" text-anchor="middle" fill="#064e3b">priečinok so záznamami</text>
+  <text x="350" y="323" text-anchor="middle" fill="#064e3b">KNIFE (jeden záznam =</text>
+  <text x="350" y="342" text-anchor="middle" fill="#064e3b">jedna naučená vec)</text>
+
+  <rect x="510" y="250" width="170" height="110" rx="12" fill="#f1f5f9" stroke="#475569"/>
+  <text x="595" y="280" text-anchor="middle" font-weight="700" fill="#0f172a">GITHUB</text>
+  <text x="595" y="304" text-anchor="middle" fill="#0f172a">úložisko online,</text>
+  <text x="595" y="323" text-anchor="middle" fill="#0f172a">uchová každú</text>
+  <text x="595" y="342" text-anchor="middle" fill="#0f172a">zmenu</text>
+
+  <rect x="740" y="60" width="160" height="110" rx="12" fill="#fefce8" stroke="#ca8a04"/>
+  <text x="820" y="90" text-anchor="middle" font-weight="700" fill="#713f12">SÚKROMNÝ REŽIM</text>
+  <text x="820" y="114" text-anchor="middle" fill="#713f12">náhľad len u teba,</text>
+  <text x="820" y="133" text-anchor="middle" fill="#713f12">tvoje know-how</text>
+  <text x="820" y="152" text-anchor="middle" fill="#713f12">zostáva tvoje</text>
+
+  <rect x="740" y="250" width="160" height="110" rx="12" fill="#eff6ff" stroke="#2563eb"/>
+  <text x="820" y="280" text-anchor="middle" font-weight="700" fill="#1e3a8a">VEREJNÝ REŽIM</text>
+  <text x="820" y="304" text-anchor="middle" fill="#1e3a8a">web na GitHub Pages,</text>
+  <text x="820" y="323" text-anchor="middle" fill="#1e3a8a">tvoja vizitka</text>
+  <text x="820" y="342" text-anchor="middle" fill="#1e3a8a">pre komunitu</text>
+
+  <rect x="740" y="395" width="160" height="50" rx="10" fill="#fff" stroke="#94a3b8" stroke-dasharray="5 4"/>
+  <text x="820" y="417" text-anchor="middle" fill="#334155">vlastná doména</text>
+  <text x="820" y="435" text-anchor="middle" font-size="12" fill="#64748b">(voliteľné)</text>
+
+  <rect x="20" y="395" width="660" height="50" rx="10" fill="#fff" stroke="#94a3b8" stroke-dasharray="5 4"/>
+  <text x="350" y="417" text-anchor="middle" fill="#334155">Neskôr, keď máš základ: metodiky 7Ds · SDLC · Q12</text>
+  <text x="350" y="435" text-anchor="middle" font-size="12" fill="#64748b">na riadenie väčších projektov</text>
+
+  <path d="M190 125H250" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M350 195V250" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M450 305H510" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M680 290H740" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M450 150C600 150 660 120 740 115" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#a)" stroke-dasharray="6 4"/>
+  <path d="M820 360V395" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#a)" stroke-dasharray="6 4"/>
+  <text x="216" y="115" text-anchor="middle" font-size="11" fill="#475569">zadanie</text>
+  <text x="400" y="228" font-size="11" fill="#475569">zapíše súbory</text>
+  <text x="480" y="296" text-anchor="middle" font-size="11" fill="#475569">pošle</text>
+  <text x="710" y="280" text-anchor="middle" font-size="11" fill="#475569">zverejní</text>
+</svg>

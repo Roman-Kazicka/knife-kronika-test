@@ -1,0 +1,25 @@
+- skupina: "Začni tu"
+  polozky:
+    - { url: "/", nazov: "Rozcestník" }
+    - { url: "/mentor/", nazov: "Mentor: nechaj sa viesť" }
+    - { url: "/kronika/", nazov: "Kronika môjho učenia" }
+- skupina: "Kurz krok za krokom"
+  polozky:
+    - { url: "/knifes/K000001-ako-zacat-s-knife/", nazov: "1 · Ako začať s KNIFE" }
+    - { url: "/knifes/K000002-github-ucet-a-kopia-startera/", nazov: "2 · GitHub účet a kópia" }
+    - { url: "/knifes/K000003-uprava-zaznamu-v-prehliadaci/", nazov: "3 · Prvý záznam v prehliadači" }
+    - { url: "/knifes/K000004-vlastna-stranka-cez-github-pages/", nazov: "4 · Vlastná stránka" }
+    - { url: "/knifes/K000005-sukromne-alebo-verejne/", nazov: "5 · Súkromné alebo verejné" }
+    - { url: "/knifes/K000006-vscode-a-claude-code/", nazov: "6 · VS Code a Claude Code" }
+    - { url: "/knifes/K000010-claude-code-prava-a-prihlasenie/", nazov: "7 · Claude Code: prístupy" }
+    - { url: "/knifes/K000009-rezimy-prace/", nazov: "8 · Režimy práce" }
+    - { url: "/knifes/K000007-vlastna-domena-ako-subdomena/", nazov: "9 · Vlastná doména" }
+    - { url: "/knifes/K000008-pred-zverejnenim/", nazov: "10 · Pred zverejnením" }
+- skupina: "Neskôr"
+  polozky:
+    - { url: "/7ds/", nazov: "7Ds" }
+    - { url: "/sdlc/", nazov: "SDLC" }
+    - { url: "/q12/", nazov: "Q12" }
+- skupina: "O kurze"
+  polozky:
+    - { url: "/stav-overenia/", nazov: "Stav overenia" }

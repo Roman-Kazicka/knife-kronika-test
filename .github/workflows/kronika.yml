@@ -1,0 +1,35 @@
+# V kópii štartéra (u študenta) obnoví stránku kronika.md po každom uložení zmien,
+# ale len ak si študent kroniku zapol (existuje súbor .kronika-zapnuta).
+name: Kronika
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['kronika.md']
+permissions:
+  contents: write
+jobs:
+  kronika:
+    if: github.repository != 'KNIFE-Framework/knife-starter' && github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - id: zapnute
+        run: |
+          if [ -f .kronika-zapnuta ]; then echo "ano=true" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.zapnute.outputs.ano == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - if: steps.zapnute.outputs.ano == 'true'
+        run: python tools/kronika.py "https://github.com/${{ github.repository }}"
+      - if: steps.zapnute.outputs.ano == 'true'
+        run: |
+          if [ -n "$(git status --porcelain kronika.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add kronika.md
+            git commit -m "kronika: aktualizácia"
+            git push
+          fi
